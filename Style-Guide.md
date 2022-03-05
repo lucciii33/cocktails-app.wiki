@@ -1,6 +1,6 @@
-* Primary Color: 
-* Secondary Color: 
-* Tertiary Color: 
+* Primary Color: #C1436D
+* Secondary Color: #A350A3
+* Background Color: #0F0C24
 
 * Primary Font: 
 * Secondary Font: 
