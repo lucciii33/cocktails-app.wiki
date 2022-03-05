@@ -1,6 +1,6 @@
 `List Categories`
 `www.thecocktaildb.com/api/json/v1/1/list.php?c=list`
-Example - `"strCategory": "Ordinary Drink"`
+`Example - "strCategory": "Ordinary Drink"`
 
 `List Glasses`
 `www.thecocktaildb.com/api/json/v1/1/list.php?g=list`
